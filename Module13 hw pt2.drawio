@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
+  <diagram name="Страница-1" id="sj6SgoAr9I_p2jilKLui">
+    <mxGraphModel dx="1042" dy="608" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YS8j02qqQbejP53AN0Co-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Idle(Ожидание)" vertex="1">
+          <mxGeometry height="60" width="120" x="130" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="WaitingForMoney(Ожидание внесения денег)" vertex="1">
+          <mxGeometry height="70" width="150" x="370" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="MoneyReceived(Деньги получены)" vertex="1">
+          <mxGeometry height="60" width="150" x="570" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="TicketDispensed(Билет выдан)" vertex="1">
+          <mxGeometry height="80" width="140" x="810" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="TransactionCanceled(Транзакция отменена)" vertex="1">
+          <mxGeometry height="70" width="190" x="300" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-39" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="60" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-40" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;perimeter=ellipsePerimeter;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="980" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-41" edge="1" parent="1" source="YS8j02qqQbejP53AN0Co-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="YS8j02qqQbejP53AN0Co-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-42" edge="1" parent="1" source="YS8j02qqQbejP53AN0Co-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="YS8j02qqQbejP53AN0Co-35" value="Выбор билета">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-43" edge="1" parent="1" source="YS8j02qqQbejP53AN0Co-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="YS8j02qqQbejP53AN0Co-36" value="Внесение необходимой суммы">
+          <mxGeometry relative="1" x="0.2121" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-44" edge="1" parent="1" source="YS8j02qqQbejP53AN0Co-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="YS8j02qqQbejP53AN0Co-37" value="Выдача билета">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-45" edge="1" parent="1" source="YS8j02qqQbejP53AN0Co-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="YS8j02qqQbejP53AN0Co-40" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-46" edge="1" parent="1" source="YS8j02qqQbejP53AN0Co-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="YS8j02qqQbejP53AN0Co-38" value="Отмена">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-47" edge="1" parent="1" source="YS8j02qqQbejP53AN0Co-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="YS8j02qqQbejP53AN0Co-38" value="Отмена">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-48" edge="1" parent="1" source="YS8j02qqQbejP53AN0Co-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="YS8j02qqQbejP53AN0Co-34" value="Возврат к ожиданию">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="375" y="460" />
+              <mxPoint x="375" y="500" />
+              <mxPoint x="160" y="500" />
+              <mxPoint x="160" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="ChangeReturned(Возврат сдачи)" vertex="1">
+          <mxGeometry height="80" width="160" x="500" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-50" edge="1" parent="1" source="YS8j02qqQbejP53AN0Co-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="YS8j02qqQbejP53AN0Co-49" value="Избыточная сумма">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-51" edge="1" parent="1" source="YS8j02qqQbejP53AN0Co-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="YS8j02qqQbejP53AN0Co-37" value="Выдача билета">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YS8j02qqQbejP53AN0Co-52" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" value="Автомат по продаже билетов&lt;div&gt;Диаграмма состояний&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="300" x="350" y="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
